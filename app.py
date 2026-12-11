@@ -67,7 +67,8 @@ a, b, c, d = st.columns(4)
 with a:
     tarjeta('Cantidad de materias con una diferencia significativa de desaprobación entre 1ra y Recursada', str(len(seleccion)), f'Materias mostradas con diferencia &gt; {LIMITE_DIFERENCIA} puntos porcentuales', color='#92a900')
 with b:
-    tarjeta('Porcentaje de desaprobados explicados por el año', '40,32%', '', color='#d43b3b')
+    tarjeta('Porcentaje de disminución en la tasa de desaprobación explicada por el paso de los años.',
+    '47,61%, '', color='#c49a00')
 with c:
     st.markdown(f'''<div class="kpi"><div class="kpi-label">Materia más difícil según índice de dificultad</div>
     <div class="kpi-value" style="font-size:1.16rem; white-space:nowrap;">
